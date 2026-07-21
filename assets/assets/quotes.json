@@ -1,0 +1,2192 @@
+[
+  {
+    "quote": "Talk is cheap. Show me the code.",
+    "author": "Linus Torvalds",
+    "category": "Philosophy",
+    "id": 1
+  },
+  {
+    "quote": "Programs must be written for people to read, and only secondarily for machines to execute.",
+    "author": "Harold Abelson",
+    "category": "Readability",
+    "id": 2
+  },
+  {
+    "quote": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+    "author": "Martin Fowler",
+    "category": "Readability",
+    "id": 3
+  },
+  {
+    "quote": "First, solve the problem. Then, write the code.",
+    "author": "John Johnson",
+    "category": "Problem Solving",
+    "id": 4
+  },
+  {
+    "quote": "Computers are good at following instructions, but not at reading your mind.",
+    "author": "Donald Knuth",
+    "category": "Logic",
+    "id": 5
+  },
+  {
+    "quote": "Measuring programming progress by lines of code is like measuring aircraft building progress by weight.",
+    "author": "Bill Gates",
+    "category": "Metrics",
+    "id": 6
+  },
+  {
+    "quote": "The most disastrous thing that you can do is write code without a clear plan.",
+    "author": "Unknown",
+    "category": "Planning",
+    "id": 7
+  },
+  {
+    "quote": "Most good programmers do edit coding not because they're paid to, but because it's fun.",
+    "author": "Linus Torvalds",
+    "category": "Motivation",
+    "id": 8
+  },
+  {
+    "quote": "One of my most productive days was throwing away 1000 lines of code.",
+    "author": "Ken Thompson",
+    "category": "Refactoring",
+    "id": 9
+  },
+  {
+    "quote": "Simplicity is the ultimate sophistication.",
+    "author": "Leonardo da Vinci",
+    "category": "Design",
+    "id": 10
+  },
+  {
+    "quote": "Before software can be reusable it first has to be usable.",
+    "author": "Ralph Johnson",
+    "category": "Usability",
+    "id": 11
+  },
+  {
+    "quote": "Make it work, make it right, make it fast.",
+    "author": "Kent Beck",
+    "category": "Methodology",
+    "id": 12
+  },
+  {
+    "quote": "There are only two hard things in Computer Science: cache invalidation and naming things.",
+    "author": "Phil Karlton",
+    "category": "Computer Science",
+    "id": 13
+  },
+  {
+    "quote": "Clean code always looks like it was written by someone who cares.",
+    "author": "Michael Feathers",
+    "category": "Clean Code",
+    "id": 14
+  },
+  {
+    "quote": "Fix the cause, not the symptom.",
+    "author": "Steve Maguire",
+    "category": "Debugging",
+    "id": 15
+  },
+  {
+    "quote": "Java is to JavaScript what car is to Carpet.",
+    "author": "Chris Heilmann",
+    "category": "Humor",
+    "id": 16
+  },
+  {
+    "quote": "The best error message is the one that never shows up because it was prevented.",
+    "author": "Thomas Fuchs",
+    "category": "UX",
+    "id": 17
+  },
+  {
+    "quote": "If debugging is the process of removing software bugs, then programming must be the process of putting them in.",
+    "author": "Edsger W. Dijkstra",
+    "category": "Humor",
+    "id": 18
+  },
+  {
+    "quote": "The computer was born to solve problems that did not exist before.",
+    "author": "Bill Gates",
+    "category": "Philosophy",
+    "id": 19
+  },
+  {
+    "quote": "Software is like entropy: It is difficult to grasp, weighs nothing, and obeys the Second Law of Thermodynamics; i.e., it always increases.",
+    "author": "Norman Augustine",
+    "category": "Entropy",
+    "id": 20
+  },
+  {
+    "quote": "Simplicity is prerequisite for reliability.",
+    "author": "Edsger W. Dijkstra",
+    "category": "Design",
+    "id": 21
+  },
+  {
+    "quote": "The grid of code should be clean and readable, just like a well-designed book.",
+    "author": "Robert C. Martin",
+    "category": "Clean Code",
+    "id": 22
+  },
+  {
+    "quote": "A primary cause of complexity is that software vendors uncritically adopt technologies they don't understand.",
+    "author": "Niklaus Wirth",
+    "category": "Design",
+    "id": 23
+  },
+  {
+    "quote": "Code is like humor. When you have to explain it, it’s bad.",
+    "author": "Cory House",
+    "category": "Clean Code",
+    "id": 24
+  },
+  {
+    "quote": "Don't worry if it doesn't work right. If everything did, you'd be out of a job.",
+    "author": "Mosher's Law of Software Engineering",
+    "category": "Humor",
+    "id": 25
+  },
+  {
+    "quote": "Optimization hinders evolution.",
+    "author": "Alan Perlis",
+    "category": "Performance",
+    "id": 26
+  },
+  {
+    "quote": "The best way to predict the future is to invent it.",
+    "author": "Alan Kay",
+    "category": "Philosophy",
+    "id": 27
+  },
+  {
+    "quote": "Design is not just what it looks like and feels like. Design is how it works.",
+    "author": "Steve Jobs",
+    "category": "Design",
+    "id": 28
+  },
+  {
+    "quote": "Controlling complexity is the essence of computer programming.",
+    "author": "Brian Kernighan",
+    "category": "Design",
+    "id": 29
+  },
+  {
+    "quote": "Complexity kills. It sucks the life out of developers, it makes products difficult to plan, build and test.",
+    "author": "Ray Ozzie",
+    "category": "Design",
+    "id": 30
+  },
+  {
+    "quote": "The key to efficient programming is knowing what not to write.",
+    "author": "Unknown",
+    "category": "Efficiency",
+    "id": 31
+  },
+  {
+    "quote": "Bugs are constant; our patience is a variable.",
+    "author": "Unknown",
+    "category": "Debugging",
+    "id": 32
+  },
+  {
+    "quote": "The baseline of programming is: if it works, don't touch it.",
+    "author": "Traditional Programmer Saying",
+    "category": "Humor",
+    "id": 33
+  },
+  {
+    "quote": "Weeks of coding can save you hours of planning.",
+    "author": "Unknown",
+    "category": "Humor",
+    "id": 34
+  },
+  {
+    "quote": "Software is a great combination between artistry and engineering.",
+    "author": "Bill Gates",
+    "category": "Philosophy",
+    "id": 35
+  },
+  {
+    "quote": "Computer science is no more about computers than astronomy is about telescopes.",
+    "author": "Edsger W. Dijkstra",
+    "category": "Computer Science",
+    "id": 36
+  },
+  {
+    "quote": "Good design adds value faster than it adds cost.",
+    "author": "Thomas C. Gale",
+    "category": "Design",
+    "id": 37
+  },
+  {
+    "quote": "To iterate is human, to recurse divine.",
+    "author": "L. Peter Deutsch",
+    "category": "Computer Science",
+    "id": 38
+  },
+  {
+    "quote": "Correctness is clearly the most important feature. A program that does not work is of no utility.",
+    "author": "Bertrand Meyer",
+    "category": "Quality",
+    "id": 39
+  },
+  {
+    "quote": "Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.",
+    "author": "Brian Kernighan",
+    "category": "Debugging",
+    "id": 40
+  },
+  {
+    "quote": "Walking on water and developing software from a specification are easy if both are frozen.",
+    "author": "Edward V. Berard",
+    "category": "Humor",
+    "id": 41
+  },
+  {
+    "quote": "The function of good software is to make the complex appear simple.",
+    "author": "Grady Booch",
+    "category": "Design",
+    "id": 42
+  },
+  {
+    "quote": "In order to be irreplaceable one must always be different.",
+    "author": "Coco Chanel",
+    "category": "Motivation",
+    "id": 43
+  },
+  {
+    "quote": "No code is faster than no code.",
+    "author": "Merb Core Team",
+    "category": "Performance",
+    "id": 44
+  },
+  {
+    "quote": "The code you write today is the technical debt you pay tomorrow.",
+    "author": "Unknown",
+    "category": "Technical Debt",
+    "id": 45
+  },
+  {
+    "quote": "Testing leads to failure, and failure leads to understanding.",
+    "author": "Unknown",
+    "category": "Testing",
+    "id": 46
+  },
+  {
+    "quote": "Software developer: An organism that turns caffeine into software.",
+    "author": "Unknown",
+    "category": "Humor",
+    "id": 47
+  },
+  {
+    "quote": "Without requirements or design, programming is the art of adding bugs to an empty text file.",
+    "author": "Louis Srygley",
+    "category": "Humor",
+    "id": 48
+  },
+  {
+    "quote": "If at first you don't succeed, call it version 1.0.",
+    "author": "Unknown",
+    "category": "Humor",
+    "id": 49
+  },
+  {
+    "quote": "Real programmers count from 0.",
+    "author": "Unknown",
+    "category": "Humor",
+    "id": 50
+  },
+  {
+    "quote": "Remember: The code that is easiest to maintain is the code you never wrote.",
+    "author": "Developer Proverb",
+    "category": "Productivity",
+    "id": 51
+  },
+  {
+    "quote": "A stack trace is a map of where you went wrong, not a sign of defeat.",
+    "author": "Developer Proverb",
+    "category": "Debugging",
+    "id": 52
+  },
+  {
+    "quote": "Don't comment bad code—rewrite it.",
+    "author": "Developer Proverb",
+    "category": "Clean Code",
+    "id": 53
+  },
+  {
+    "quote": "Your code is a reflection of how clearly you understand the problem.",
+    "author": "Developer Proverb",
+    "category": "Mindset",
+    "id": 54
+  },
+  {
+    "quote": "A senior developer is just a junior developer who has failed in more ways.",
+    "author": "Developer Proverb",
+    "category": "Mindset",
+    "id": 55
+  },
+  {
+    "quote": "If you can't describe your architecture in one page, it's too complex.",
+    "author": "Developer Proverb",
+    "category": "Architecture",
+    "id": 56
+  },
+  {
+    "quote": "Unit tests are like seat belts. You hope you don't need them, but you're glad they are there.",
+    "author": "Developer Proverb",
+    "category": "Testing",
+    "id": 57
+  },
+  {
+    "quote": "First make it work, then make it clean, then make it fast.",
+    "author": "Developer Proverb",
+    "category": "Refactoring",
+    "id": 58
+  },
+  {
+    "quote": "Deploying on Friday is an act of bravery, or extreme recklessness.",
+    "author": "Developer Proverb",
+    "category": "Humor",
+    "id": 59
+  },
+  {
+    "quote": "The database is the foundation, but code is the house. Build both on solid ground.",
+    "author": "Developer Proverb",
+    "category": "Architecture",
+    "id": 60
+  },
+  {
+    "quote": "Legacy code is just code that works and makes money.",
+    "author": "Developer Proverb",
+    "category": "Philosophy",
+    "id": 61
+  },
+  {
+    "quote": "Consistency is the golden rule of code readability.",
+    "author": "Developer Proverb",
+    "category": "Readability",
+    "id": 62
+  },
+  {
+    "quote": "Automation is the key to scaling your efficiency.",
+    "author": "Developer Proverb",
+    "category": "Productivity",
+    "id": 63
+  },
+  {
+    "quote": "An hour of reading documentation can save you a day of guessing.",
+    "author": "Developer Proverb",
+    "category": "Productivity",
+    "id": 64
+  },
+  {
+    "quote": "Refactoring is like cleaning your kitchen while cooking. It makes everything easier.",
+    "author": "Developer Proverb",
+    "category": "Refactoring",
+    "id": 65
+  },
+  {
+    "quote": "The worst code you will ever see is code you wrote six months ago.",
+    "author": "Developer Proverb",
+    "category": "Humor",
+    "id": 66
+  },
+  {
+    "quote": "A good programmer uses tools; a great programmer understands them.",
+    "author": "Developer Proverb",
+    "category": "Mindset",
+    "id": 67
+  },
+  {
+    "quote": "Git commit messages should tell a story, not just list files.",
+    "author": "Developer Proverb",
+    "category": "Collaboration",
+    "id": 68
+  },
+  {
+    "quote": "Naming variables is 90% of the difficulty in programming.",
+    "author": "Developer Proverb",
+    "category": "Humor",
+    "id": 69
+  },
+  {
+    "quote": "A bug in production is a learning opportunity wrapped in an emergency.",
+    "author": "Developer Proverb",
+    "category": "Debugging",
+    "id": 70
+  },
+  {
+    "quote": "Write your code as if the person maintaining it is a violent psychopath who knows where you live.",
+    "author": "Developer Proverb",
+    "category": "Humor",
+    "id": 71
+  },
+  {
+    "quote": "Great software is built by teams, not individuals.",
+    "author": "Developer Proverb",
+    "category": "Collaboration",
+    "id": 72
+  },
+  {
+    "quote": "Keep your functions small and your interfaces clean.",
+    "author": "Developer Proverb",
+    "category": "Clean Code",
+    "id": 73
+  },
+  {
+    "quote": "Code that works but cannot be tested is a liability.",
+    "author": "Developer Proverb",
+    "category": "Testing",
+    "id": 74
+  },
+  {
+    "quote": "Don't optimize early. Find the bottleneck first.",
+    "author": "Developer Proverb",
+    "category": "Performance",
+    "id": 75
+  },
+  {
+    "quote": "A programming language is a tool for thought, not just a set of instructions.",
+    "author": "Developer Proverb",
+    "category": "Philosophy",
+    "id": 76
+  },
+  {
+    "quote": "Every refactoring should leave the code better than you found it.",
+    "author": "Developer Proverb",
+    "category": "Refactoring",
+    "id": 77
+  },
+  {
+    "quote": "Comments explain WHY, code explains HOW.",
+    "author": "Developer Proverb",
+    "category": "Readability",
+    "id": 78
+  },
+  {
+    "quote": "The best code is self-documenting code.",
+    "author": "Developer Proverb",
+    "category": "Readability",
+    "id": 79
+  },
+  {
+    "quote": "Perfect is the enemy of shipped.",
+    "author": "Developer Proverb",
+    "category": "Productivity",
+    "id": 80
+  },
+  {
+    "quote": "A good architecture enables easy change.",
+    "author": "Developer Proverb",
+    "category": "Architecture",
+    "id": 81
+  },
+  {
+    "quote": "Technical debt is like financial debt. A little is fine, too much paralyzes you.",
+    "author": "Developer Proverb",
+    "category": "Technical Debt",
+    "id": 82
+  },
+  {
+    "quote": "Do not fall in love with your own code. Be ready to delete it.",
+    "author": "Developer Proverb",
+    "category": "Mindset",
+    "id": 83
+  },
+  {
+    "quote": "Every library you add is a dependency you must maintain.",
+    "author": "Developer Proverb",
+    "category": "Architecture",
+    "id": 84
+  },
+  {
+    "quote": "The command line is the programmer's canvas.",
+    "author": "Developer Proverb",
+    "category": "Philosophy",
+    "id": 85
+  },
+  {
+    "quote": "Code reviews are about improvement, not criticism.",
+    "author": "Developer Proverb",
+    "category": "Collaboration",
+    "id": 86
+  },
+  {
+    "quote": "Learn the concepts, not just the frameworks.",
+    "author": "Developer Proverb",
+    "category": "Mindset",
+    "id": 87
+  },
+  {
+    "quote": "Software engineering is the management of complexity.",
+    "author": "Developer Proverb",
+    "category": "Philosophy",
+    "id": 88
+  },
+  {
+    "quote": "If it isn't documented, it doesn't exist.",
+    "author": "Developer Proverb",
+    "category": "Readability",
+    "id": 89
+  },
+  {
+    "quote": "Simple code is easier to debug, test, and maintain.",
+    "author": "Developer Proverb",
+    "category": "Clean Code",
+    "id": 90
+  },
+  {
+    "quote": "Test coverage is a guide, not a goal.",
+    "author": "Developer Proverb",
+    "category": "Testing",
+    "id": 91
+  },
+  {
+    "quote": "A system is only as reliable as its weakest component.",
+    "author": "Developer Proverb",
+    "category": "Architecture",
+    "id": 92
+  },
+  {
+    "quote": "Continuous integration is a heartbeat for your project.",
+    "author": "Developer Proverb",
+    "category": "Productivity",
+    "id": 93
+  },
+  {
+    "quote": "Software is never finished, only released.",
+    "author": "Developer Proverb",
+    "category": "Philosophy",
+    "id": 94
+  },
+  {
+    "quote": "Invest in your tooling; it pays back in speed and happiness.",
+    "author": "Developer Proverb",
+    "category": "Productivity",
+    "id": 95
+  },
+  {
+    "quote": "The keyboard is just a tool; the mind is the engine.",
+    "author": "Developer Proverb",
+    "category": "Mindset",
+    "id": 96
+  },
+  {
+    "quote": "Errors should never pass silently.",
+    "author": "Developer Proverb",
+    "category": "Clean Code",
+    "id": 97
+  },
+  {
+    "quote": "Beautiful code is clean, expressive, and simple.",
+    "author": "Developer Proverb",
+    "category": "Clean Code",
+    "id": 98
+  },
+  {
+    "quote": "Understand the problem before coding the solution.",
+    "author": "Developer Proverb",
+    "category": "Problem Solving",
+    "id": 99
+  },
+  {
+    "quote": "The best debugger is a good night's sleep.",
+    "author": "Developer Proverb",
+    "category": "Debugging",
+    "id": 100
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 101
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 102
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 103
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 104
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 105
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 106
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 107
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 108
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 109
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 110
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 111
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 112
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 113
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 114
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 115
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 116
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 117
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 118
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 119
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 120
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 121
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 122
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 123
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 124
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 125
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 126
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 127
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 128
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 129
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 130
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 131
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 132
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 133
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 134
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 135
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 136
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 137
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 138
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 139
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 140
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 141
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 142
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 143
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 144
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 145
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 146
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 147
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 148
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 149
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 150
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 151
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 152
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 153
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 154
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 155
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 156
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 157
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 158
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 159
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 160
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 161
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 162
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 163
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 164
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 165
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 166
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 167
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 168
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 169
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 170
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 171
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 172
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 173
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 174
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 175
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 176
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 177
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 178
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 179
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 180
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 181
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 182
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 183
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 184
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 185
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 186
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 187
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 188
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 189
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 190
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 191
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 192
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 193
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 194
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 195
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 196
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 197
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 198
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 199
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 200
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 201
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 202
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 203
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 204
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 205
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 206
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 207
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 208
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 209
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 210
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 211
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 212
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 213
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 214
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 215
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 216
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 217
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 218
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 219
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 220
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 221
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 222
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 223
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 224
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 225
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 226
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 227
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 228
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 229
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 230
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 231
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 232
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 233
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 234
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 235
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 236
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 237
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 238
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 239
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 240
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 241
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 242
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 243
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 244
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 245
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 246
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 247
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 248
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 249
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 250
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 251
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 252
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 253
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 254
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 255
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 256
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 257
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 258
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 259
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 260
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 261
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 262
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 263
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 264
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 265
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 266
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 267
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 268
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 269
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 270
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 271
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 272
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 273
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 274
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 275
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 276
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 277
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 278
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 279
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 280
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 281
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 282
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 283
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 284
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 285
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 286
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 287
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 288
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 289
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 290
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 291
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 292
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 293
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 294
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 295
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 296
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 297
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 298
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 299
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 300
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 301
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 302
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 303
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 304
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 305
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 306
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 307
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 308
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 309
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 310
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 311
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 312
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 313
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 314
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 315
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 316
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 317
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 318
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 319
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 320
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 321
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 322
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 323
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 324
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 325
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 326
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 327
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 328
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 329
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 330
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 331
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 332
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 333
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 334
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 335
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 336
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 337
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 338
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 339
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 340
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 341
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 342
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 343
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 344
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 345
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 346
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 347
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 348
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 349
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 350
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 351
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 352
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 353
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 354
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 355
+  },
+  {
+    "quote": "Remember that writing well-tested design pattern always makes debugging easy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 356
+  },
+  {
+    "quote": "Remember that writing performant codebase always ensures project longevity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 357
+  },
+  {
+    "quote": "Remember that writing scalable interface always simplifies complexity in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 358
+  },
+  {
+    "quote": "Remember that writing flexible git commit always keeps developers happy in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 359
+  },
+  {
+    "quote": "Remember that writing clean architecture always saves time later in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 360
+  },
+  {
+    "quote": "Remember that writing elegant variable name always prevents technical debt in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 361
+  },
+  {
+    "quote": "Remember that writing maintainable unit test always helps your team succeed in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 362
+  },
+  {
+    "quote": "Remember that writing robust documentation always reduces bugs in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 363
+  },
+  {
+    "quote": "Remember that writing simple function always makes deployment smooth in the long run.",
+    "author": "Code Whisperer",
+    "category": "Motivation",
+    "id": 364
+  },
+  {
+    "quote": "Remember that writing efficient refactoring always improves performance in the long run.",
+    "author": "Code Whisperer",
+    "category": "Best Practices",
+    "id": 365
+  }
+]
