@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "random-dev-quote"
+version = "1.0.0"
+description = "A command line tool to display inspiring, funny, and wise developer quotes."
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "JAIN2309", email = "jain.git@example.com"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+dependencies = [
+    "colorama>=0.4.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/JAIN2309/random_dev_quote"
+Bug-Tracker = "https://github.com/JAIN2309/random_dev_quote/issues"
+
+[project.scripts]
+devquote = "random_dev_quote.cli:main"
+random-dev-quote = "random_dev_quote.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["random_dev_quote"]
+
+[tool.setuptools.package-data]
+random_dev_quote = ["data/*.json"]
